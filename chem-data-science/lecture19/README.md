@@ -1,16 +1,6 @@
 # 화학데이터사이언스 · Lecture 19 — 논문 그림 그리기
 
-Taylor Sparks, *Python to make nice figures* Part III 를 따라가는 실습.
-
-## Colab 에서 열기 (파일을 올릴 필요 없음)
-
-| 노트북 | Colab |
-|---|---|
-| 학생용 | [Open in Colab](https://colab.research.google.com/github/gwanyeong/my_projects/blob/master/chem-data-science/lecture19/Lecture19_학생용.ipynb) |
-| 교수용 (정답 · 시연) | [Open in Colab](https://colab.research.google.com/github/gwanyeong/my_projects/blob/master/chem-data-science/lecture19/Lecture19_교수용.ipynb) |
-
-- 링크로 연 다음 `파일 → Drive에 사본 저장` 을 하면 자기 드라이브에 저장된다.
-- 데이터는 노트북의 `BASE` 주소 (이 저장소의 `data/` 폴더) 에서 바로 읽는다.
+Taylor Sparks, *Python to make nice figures* Part III 를 따라가는 실습에서 불러 쓰는 데이터 폴더.
 
 ## data/
 
